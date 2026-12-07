@@ -1,0 +1,17 @@
+PROTEFOR - SITE INSTITUCIONAL
+
+Arquivos:
+- index.html: página inicial responsiva
+- privacidade.html: política de privacidade
+- termos.html: termos de uso
+
+Como publicar:
+1. Extraia o ZIP.
+2. Envie os três arquivos para a pasta pública do seu hosting (ex.: public_html) ou para um repositório Netlify.
+3. index.html deve ficar na raiz.
+
+Observações:
+- Os botões direcionam ao WhatsApp +55 48 98459-6913.
+- As imagens de destaque são carregadas de URLs externas do Unsplash (requer internet).
+- Revise endereço, serviços, textos legais e informações comerciais antes de publicar.
+- Site institucional não garante aprovação em Google Ads. A aprovação depende da política, destino, transparência, oferta e demais verificações do Google.
